@@ -26,7 +26,7 @@ import '../painel.css'
 
 function saudacao() {
   const h = new Date().getHours()
-  return h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'
+  return h < 5 ? 'Boa noite' : h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'
 }
 
 // Builds the selectable month options normalized to YYYY-MM-01 as required by POST /api/indicators

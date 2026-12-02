@@ -98,7 +98,7 @@ export default function RevisarEnvio({ envio, aoFechar, modoInicial = 'ver' }) {
 
   const devolver = async () => {
     if (motivo.trim().length < 10) {
-      setErro('Explique o motivo em poucas palavras (mínimo de 10 caracteres) — o estabelecimento vai ler isso.')
+      setErro('Explique o motivo em poucas palavras (mínimo de 10 caracteres). O estabelecimento vai ler esta mensagem.')
       return
     }
     setEnviandoAcao(true)

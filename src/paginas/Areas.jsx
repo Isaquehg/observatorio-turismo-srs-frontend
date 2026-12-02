@@ -2,6 +2,28 @@ import LayoutPainel from '../componentes/LayoutPainel'
 import { useEnvios } from '../contexto/Envios'
 import { useSessao } from '../contexto/Sessao'
 
+export function AreaTurista() {
+  const menu = [
+    {
+      secao: 'Meu espaço',
+      itens: [
+        { para: '/turista', rotulo: 'Início', icone: 'casa', fim: true },
+        { para: '/turista/explorar', rotulo: 'Guia da cidade', icone: 'mapa' },
+        { para: '/turista/favoritos', rotulo: 'Meu roteiro', icone: 'estrela' },
+      ],
+    },
+    {
+      secao: 'Consultar',
+      itens: [
+        { para: '/conheca-a-cidade', rotulo: 'Conheça a cidade', icone: 'pin', externo: true },
+        { para: '/indicadores', rotulo: 'Indicadores da cidade', icone: 'painel', externo: true },
+        { para: '/relatorios', rotulo: 'Relatórios', icone: 'arquivo', externo: true },
+      ],
+    },
+  ]
+  return <LayoutPainel perfil="turista" menu={menu} />
+}
+
 export function AreaComerciante() {
   const { sessao } = useSessao()
   const { estabelecimento } = useEnvios()
